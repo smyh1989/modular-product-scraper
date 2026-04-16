@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+scraper.log
+.env
+.venv/
+venv/

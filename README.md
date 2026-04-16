@@ -62,6 +62,7 @@ Here is a sample of the scraped data:
   "description": "15.6\", AMD E2-3800 1.3GHz, 4GB, 500GB, Windows 8.1",
   "specs": {}
 }
+```
 The full dataset is saved in JSON, CSV, Excel, and SQLite formats inside the output/ directory.
 
 ## Reliability Features
